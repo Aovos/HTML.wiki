@@ -1,5 +1,3 @@
-# Meta-Daten
-
 |Code‑Element:|Code:|Beschreibung:|Beispiel:|
 |-|-|-|-|
 |Zeichensatz|`<meta charset="UTF-8">`|Legt die Zeichencodierung fest (Umlaute, Sonderzeichen)|/|
