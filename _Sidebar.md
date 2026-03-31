@@ -7,7 +7,7 @@
 ### Text
 - [Ueberschriften](https://github.com/Aovos/HTML/wiki/Ueberschriften)
 - [Textstruktur](https://github.com/Aovos/HTML/wiki/Textstruktur)
-- [Text-Formatierung](https://github.com/Aovos/HTML/wiki/TextFormatierung)
+- [TextFormatierung](https://github.com/Aovos/HTML/wiki/TextFormatierung)
 ### Elemente
 - [Links](https://github.com/Aovos/HTML/wiki/Links)
 - [Bilder](https://github.com/Aovos/HTML/wiki/Bilder)
