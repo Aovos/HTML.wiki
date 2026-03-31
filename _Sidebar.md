@@ -5,9 +5,9 @@
 - [Strukturelemente](https://github.com/Aovos/HTML/wiki/Strukturelemente)
 - [Dateipfade](https://github.com/Aovos/HTML/wiki/Dateipfade)
 ### Text
-- [Überschriften](https://github.com/Aovos/HTML/wiki/%C3%9Cberschriften)
+- [Ueberschriften](https://github.com/Aovos/HTML/wiki/%C3%9Cberschriften)
 - [Textstruktur](https://github.com/Aovos/HTML/wiki/Textstruktur)
-- [Text-Formatierung](https://github.com/Aovos/HTML/wiki/Text%E2%80%90Formatierung)
+- [Text-Formatierung](https://github.com/Aovos/HTML/wiki/TextFormatierung)
 ### Elemente
 - [Links](https://github.com/Aovos/HTML/wiki/Links)
 - [Bilder](https://github.com/Aovos/HTML/wiki/Bilder)
