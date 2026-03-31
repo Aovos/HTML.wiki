@@ -1,6 +1,4 @@
-# Tabellen
-
-## Grundaufbau
+### Grundaufbau
 ```
 <table>   = der Rahmen / die komplette Tabelle
 
@@ -16,7 +14,7 @@
 
   <tfoot>   = Tabellenfuß (z. B. Zusammenfassung, Stand, Hinweise)
 ```
-## Beispiel
+### Beispiel
 
 <table>
   <caption>Benutzerübersicht</caption>
@@ -46,7 +44,7 @@
   </tfoot>
 </table>
 
-## Struktur
+### Struktur
 
 |Code‑Element:|Code:|Beschreibung:|
 |-|-|-|
