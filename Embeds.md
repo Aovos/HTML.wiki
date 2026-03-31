@@ -2,7 +2,7 @@
 |-|-|-|
 |Externe Inhalte einbetten|`<iframe src="URL" Optionen></iframe>`|Bindet externe Inhalte wie Webseiten, YouTube‑Videos, Karten oder Tools ein.|
 
-##### Iframe‑Attribute (Optionen)
+##### (Optionen)
 
 |Code‑Element:|Code:|Beschreibung:|
 |-|-|-|
