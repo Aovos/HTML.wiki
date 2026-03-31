@@ -12,6 +12,6 @@
 - [Links](https://github.com/Aovos/HTML/wiki/Links)
 - [Bilder](https://github.com/Aovos/HTML/wiki/Bilder)
 - [Video&Audio](https://github.com/Aovos/HTML/wiki/Video&Audio)
-- [Embeds]()
+- [Embeds](https://github.com/Aovos/HTML/wiki/Embeds)
 - [Tabellen](https://github.com/Aovos/HTML/wiki/Tabellen)
 - [Formulare]()
