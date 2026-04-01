@@ -20,7 +20,7 @@
 |-|-|
 |`<!DOCTYPE html>`|Deklaration -> sagt dem Browser, dass das Dokument HTML5 ist|
 |`<html lang="de">`|HTML‑Tag -> Webseitesprache: Deutsch (zusätzliche Info)|
-| `├── <head>` |Kopfbereich -> Generelle Einstellungen (Titel, Metadaten, Favicon, Stylsheet-Link,Zeichensatz, usw.)|
+| `├── <head>` |Kopfbereich ->  General important behind-the-scenes information (Titel, Metadaten, Favicon, Stylsheet-Link,Zeichensatz, usw.)|
 | `│   ├── <meta charset="UTF-8">` | Zeichensatzdefinition (UTF‑8) |
 | `│   ├── <meta name="viewport" content="width=device-width, initial-scale=1.0">` | Skalierung für mobilen Geräten |
 | `│   ├── <title>` | Titel des Browser‑Tabs |
