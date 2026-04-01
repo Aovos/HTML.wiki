@@ -107,57 +107,77 @@
 | `<footer>` | Fußbereich | Abschlussbereich mit Infos wie Copyright, Links, Kontakt |
 
 
-## Ebene 2 – Struktur‑Elemente (organisieren Inhalte)
+# Ebene 2 – Struktur‑Container (ohne eigenen Inhalt)
 
 | Code | Code‑Element | Beschreibung |
 |------|--------------|--------------|
-| `<div>` | Allgemeiner Container | Neutrales Block‑Element ohne eigene Semantik, für Layout/Wrapper |
-| `<h1>–<h6>` | Überschriften | Titelhierarchie, `<h1>` ist die wichtigste |
-| `<ul>` | Unsortierte Liste | Strukturierende Liste (Navigation, Inhaltsblöcke) |
-| `<ol>` | Sortierte Liste | Nummerierte Liste |
-| `<li>` | Listeneintrag | Ein Element innerhalb einer Liste |
-| `<figure>` | Abbildung | Gruppiert Medien wie Bilder oder Diagramme |
-| `<figcaption>` | Bildunterschrift | Beschriftung zu einer Abbildung |
-| `<blockquote>` | Zitatblock | Markiert längere Zitate |
-| `<pre>` | Vorformatierter Text | Zeigt Text exakt mit Leerzeichen/Zeilenumbrüchen |
-| `<code>` | Code‑Inline/Block | Markiert Quellcode oder Befehle |
-| `<details>` | Ausklappbereich | Zusammenklappbare Zusatzinfos |
-| `<summary>` | Zusammenfassung | Titelzeile eines `<details>`‑Blocks |
-| `<table>` | Tabelle | Struktur für tabellarische Daten |
-| `<thead>` | Tabellenkopf | Kopfbereich einer Tabelle |
-| `<tbody>` | Tabellenkörper | Hauptdatenbereich |
-| `<tfoot>` | Tabellenfuß | Fußbereich, z. B. Summen |
-| `<tr>` | Tabellenzeile | Eine Zeile in einer Tabelle |
-| `<th>` | Tabellenkopf‑Zelle | Überschrift einer Spalte |
-| `<td>` | Tabellenzelle | Normale Tabellenzelle |
-| `<hr>` | Trennlinie | Thematische Trennung von Abschnitten |
-| `<br>` | Zeilenumbruch | Erzwingt einen manuellen Zeilenumbruch |
-| `<address>` | Kontaktinfo | Semantischer Block für Kontaktangaben |
+| `<div>` | Allgemeiner Container | Neutrales Block‑Element ohne eigene Semantik, dient nur der Struktur |
+| `<h1>–<h6>` | Überschriften | Strukturieren den Inhalt hierarchisch, bilden die inhaltliche Gliederung |
+| `<hr>` | Trennlinie | Trennt Abschnitte optisch und strukturell, ohne eigenen Inhalt |
+| `<br>` | Zeilenumbruch | Erzwingt einen Zeilenumbruch, verändert nur die Struktur im Text |
 
-> **Hinweis:** Listen können sowohl Struktur als auch Content sein.
+# Ebene 3 – Content‑Elemente (sichtbarer Inhalt & Interaktion)
 
-
-## Ebene 3 – Content‑Elemente (sichtbarer Inhalt & Interaktion)
+## Text & Inline‑Elemente
 
 | Code | Code‑Element | Beschreibung |
 |------|--------------|--------------|
 | `<p>` | Absatz | Standard‑Fließtext |
-| `<img>` | Bild | Bindet ein Bild ein, benötigt `src` und `alt` |
-| `<small>` | Kleiner Text | Für weniger wichtige Zusatzinfos |
 | `<a>` | Link | Verweis auf andere Seiten oder Bereiche |
-| `<span>` | Inline‑Container | Neutrales Inline‑Element |
-| `<strong>` | Wichtige Betonung | Semantisch starke Hervorhebung |
+| `<span>` | Inline‑Container | Inline‑Element für Textteile |
+| `<strong>` | Wichtige Betonung | Semantische Hervorhebung |
 | `<em>` | Betonung | Hervorhebung durch Betonung |
 | `<mark>` | Hervorhebung | Markierter Text |
-| `<abbr>` | Abkürzung | Mit optionalem `title` für Erklärung |
-| `<time>` | Zeitangabe | Für Datum/Zeit, maschinenlesbar |
-| `<form>` | Formular | Container für Eingabefelder |
-| `<label>` | Beschriftung | Verknüpft Text mit einem Formularfeld |
-| `<input>` | Eingabefeld | Einfache Benutzereingabe (Text, Checkbox, etc.) |
-| `<textarea>` | Mehrzeiliges Eingabefeld | Für längere Texteingaben |
-| `<select>` | Auswahlfeld | Dropdown‑Liste |
-| `<option>` | Auswahloption | Ein Eintrag in einem Dropdown |
-| `<button>` | Button | Auslöse‑Element, z. B. zum Absenden |
-| `<fieldset>` | Formular‑Gruppe | Gruppiert Formularfelder |
-| `<legend>` | Gruppen‑Titel | Titel eines `<fieldset>` |
-| `<script>` | Skript | Bindet JavaScript ein oder enthält Inline‑JS |
+| `<small>` | Kleiner Text | Zusatzinfos |
+| `<abbr>` | Abkürzung | Abkürzung mit Erklärung |
+| `<time>` | Zeitangabe | Datum/Zeit, maschinenlesbar |
+
+
+## Medien & Abbildungen
+
+| Code | Code‑Element | Beschreibung |
+|------|--------------|--------------|
+| `<img>` | Bild | Sichtbares Bild |
+| `<figure>` | Abbildung | Medienblock (Bild, Diagramm, Code, etc.) |
+| `<figcaption>` | Bildunterschrift | Beschriftung einer Abbildung |
+
+
+## Listen
+
+| Code | Code‑Element | Beschreibung |
+|------|--------------|--------------|
+| `<ul>` | Unsortierte Liste | Inhaltliche Aufzählung |
+| `<ol>` | Sortierte Liste | Nummerierte Aufzählung |
+| `<li>` | Listeneintrag | Ein Eintrag in einer Liste |
+
+
+## Tabellen
+
+| Code | Code‑Element | Beschreibung |
+|------|--------------|--------------|
+| `<table>` | Tabelle | Tabellarische Darstellung von Daten |
+| `<thead>` | Tabellenkopf | Kopfbereich einer Tabelle |
+| `<tbody>` | Tabellenkörper | Hauptdatenbereich |
+| `<tfoot>` | Tabellenfuß | Fußbereich |
+| `<tr>` | Tabellenzeile | Eine Zeile in einer Tabelle |
+| `<th>` | Tabellenkopf‑Zelle | Spaltenüberschrift |
+| `<td>` | Tabellenzelle | Inhalt einer Tabelle |
+
+
+## Code & technische Darstellung
+
+| Code | Code‑Element | Beschreibung |
+|------|--------------|--------------|
+| `<pre>` | Vorformatierter Text | Zeigt Text exakt mit Leerzeichen/Zeilenumbrüchen |
+| `<code>` | Code‑Inline/Block | Darstellung von Quellcode |
+| `<blockquote>` | Zitatblock | Längere Zitate |
+
+
+## Formulare & Eingaben
+
+| Code | Code‑Element | Beschreibung |
+|------|--------------|--------------|
+| `<form>` | Formular | Interaktiver Inhalt |
+| `<label>` | Beschriftung | Beschriftet Formularfelder |
+| `<input>` | Eingabefeld | Benutzerinteraktion |
+| `<textarea>` | Mehr
