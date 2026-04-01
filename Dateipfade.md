@@ -1,7 +1,7 @@
 > Alle eingebundenen Dateien (Bilder, Videos, Audio, CSS, JS, interne Links, Downloads …) verwenden dasselbe Pfadsystem.
 
 ### Beispiel: Ordnerstruktur (ASCII)
-```html
+
 # Vollständig logische Projektstruktur (mit höheren Ebenen)
 
 Dokumente/
