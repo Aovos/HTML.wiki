@@ -30,13 +30,13 @@ Dokumente/
 
 ```
 
-|Code‑Element|Code|Beschreibung|Beispiel|
-|-|-|-|-|
-|Aktueller Ordner|`./`|Verweist auf den aktuellen Ordner (kann weggelassen werden)|`bild.jpg`|
-|Eine Ebene höher|`../datei.txt`|Greift auf eine Datei im übergeordneten Ordner zu|`../datei.txt`|
-|Zwei Ebenen höher|`../../datei.pdf`|Greift auf eine Datei zwei Ordner höher zu|`../../datei.pdf`|
-|Drei Ebenen höher|`../../../datei.mp4`|Greift auf eine Datei drei Ordner höher zu|`../../../datei.mp4`|
+|Code‑Element|Code|Beschreibung|
+|-|-|-|
+|Aktueller Ordner|`./`|Verweist auf den aktuellen Ordner (kann weggelassen werden)|
+|Eine Ebene höher|`../datei.txt`|Greift auf eine Datei im übergeordneten Ordner zu|
+|Zwei Ebenen höher|`../../datei.pdf`|Greift auf eine Datei zwei Ordner höher zu|
+|Drei Ebenen höher|`../../../datei.mp4`|Greift auf eine Datei drei Ordner höher zu|
 |Datei im aktuellen Ordner|`bild.jpg`|Lädt eine Datei aus dem selben Ordner|`bild.jpg`|
-|Eine Ebene tiefer|`unterordner/datei.png`|Greift auf Datei im Unterordner zu|`unterordner/datei.png`|
-|Zwei Ebenen tiefer|`unterordner/unterordner/datei.png`|Greift auf Datei im Unterunterordner zu|`unterordner/datei.png`|
-|Absolute URL|`https://example.com/...`|Externer Pfad zu Bild/Video/Datei|`https://example.com/logo.png`|
+|Eine Ebene tiefer|`unterordner/datei.png`|Greift auf Datei im Unterordner zu|
+|Zwei Ebenen tiefer|`unterordner/unterordner/datei.png`|Greift auf Datei im Unterunterordner zu|
+|Absolute URL|`https://example.com/...`|Externer Pfad zu Bild/Video/Datei|
