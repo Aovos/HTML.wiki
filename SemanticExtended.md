@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="de">
  ├── <head>
@@ -86,3 +87,4 @@
              │     ├── <a href="#">Impressum</a>
              │     └── <a href="#">Datenschutz</a>
              └── <script>console.log("Footer Script")</script>
+```
