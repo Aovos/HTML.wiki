@@ -29,3 +29,6 @@
 | `│   ├── <meta name="description" content="…">` | Beschreibung für Suchmaschinen |
 | `│   └── <meta name="author" content="…">` | Angabe des Autors |
 | `└── <body>` | Sichtbarer Inhaltsbereich |
+
+
+
