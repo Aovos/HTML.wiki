@@ -3,7 +3,9 @@
 - [Grundaufbau](https://github.com/Aovos/HTML/wiki/Grundaufbau)
 - [Metadaten](https://github.com/Aovos/HTML/wiki/Metadaten)
 - [SemanticBasic](https://github.com/Aovos/HTML/wiki/SemanticBasic)
+- [SemanticExtended](https://github.com/Aovos/HTML/wiki/SemanticExtended)
 - [Dateipfade](https://github.com/Aovos/HTML/wiki/Dateipfade)
+
 ### Text
 - [Ueberschriften](https://github.com/Aovos/HTML/wiki/Ueberschriften)
 - [Textstruktur](https://github.com/Aovos/HTML/wiki/Textstruktur)
