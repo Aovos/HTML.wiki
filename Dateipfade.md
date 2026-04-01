@@ -37,5 +37,6 @@ Dokumente/
 |Zwei Ebenen höher|`../../datei.pdf`|Greift auf eine Datei zwei Ordner höher zu|`../../datei.pdf`|
 |Drei Ebenen höher|`../../../datei.mp4`|Greift auf eine Datei drei Ordner höher zu|`../../../datei.mp4`|
 |Datei im aktuellen Ordner|`bild.jpg`|Lädt eine Datei aus dem selben Ordner|`bild.jpg`|
-|Datei im Unterordner|`unterordner/datei.png`|Greift auf Datei im Unterordner zu|`unterordner/datei.png`|
+|Eine Ebene tiefer|`unterordner/datei.png`|Greift auf Datei im Unterordner zu|`unterordner/datei.png`|
+|Zwei Ebenen tiefer|`unterordner/unterordner/datei.png`|Greift auf Datei im Unterunterordner zu|`unterordner/datei.png`|
 |Absolute URL|`https://example.com/...`|Externer Pfad zu Bild/Video/Datei|`https://example.com/logo.png`|
