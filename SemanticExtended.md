@@ -94,7 +94,7 @@
              └── <script>console.log("Footer Script")</script>
 ```
 
-## Ebene 1 – Grund‑Semantik (Seitenstruktur)
+### Ebene 1 – Grund‑Semantik (Seitenstruktur)
 
 | Code | Code‑Element | Beschreibung |
 |------|--------------|--------------|
@@ -107,7 +107,7 @@
 | `<footer>` | Fußbereich | Abschlussbereich mit Infos wie Copyright, Links, Kontakt |
 
 
-# Ebene 2 – Struktur‑Container (ohne eigenen Inhalt)
+### Ebene 2 – Struktur‑Container (ohne eigenen Inhalt)
 
 | Code | Code‑Element | Beschreibung |
 |------|--------------|--------------|
@@ -116,9 +116,9 @@
 | `<hr>` | Trennlinie | Trennt Abschnitte optisch und strukturell, ohne eigenen Inhalt |
 | `<br>` | Zeilenumbruch | Erzwingt einen Zeilenumbruch, verändert nur die Struktur im Text |
 
-# Ebene 3 – Content‑Elemente (sichtbarer Inhalt & Interaktion)
+### Ebene 3 – Content‑Elemente (sichtbarer Inhalt & Interaktion)
 
-## Text & Inline‑Elemente
+#### Text & Inline‑Elemente
 
 | Code | Code‑Element | Beschreibung |
 |------|--------------|--------------|
@@ -133,7 +133,7 @@
 | `<time>` | Zeitangabe | Datum/Zeit, maschinenlesbar |
 
 
-## Medien & Abbildungen
+#### Medien & Abbildungen
 
 | Code | Code‑Element | Beschreibung |
 |------|--------------|--------------|
@@ -142,7 +142,7 @@
 | `<figcaption>` | Bildunterschrift | Beschriftung einer Abbildung |
 
 
-## Listen
+#### Listen
 
 | Code | Code‑Element | Beschreibung |
 |------|--------------|--------------|
@@ -151,7 +151,7 @@
 | `<li>` | Listeneintrag | Ein Eintrag in einer Liste |
 
 
-## Tabellen
+#### Tabellen
 
 | Code | Code‑Element | Beschreibung |
 |------|--------------|--------------|
@@ -164,7 +164,7 @@
 | `<td>` | Tabellenzelle | Inhalt einer Tabelle |
 
 
-## Code & technische Darstellung
+#### Code & technische Darstellung
 
 | Code | Code‑Element | Beschreibung |
 |------|--------------|--------------|
@@ -173,7 +173,7 @@
 | `<blockquote>` | Zitatblock | Längere Zitate |
 
 
-## Formulare & Eingaben
+#### Formulare & Eingaben
 
 | Code | Code‑Element | Beschreibung |
 |------|--------------|--------------|
