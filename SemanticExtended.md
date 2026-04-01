@@ -45,31 +45,35 @@
        │     │     └── <footer>
        │     │           └── <small>Datum...</small>
        │     │
-       │     ├── <table>
-       │     │     ├── <thead>
-       │     │     │     └── <tr>
-       │     │     │           ├── <th>...</th>
-       │     │     │           └── <th>...</th>
-       │     │     ├── <tbody>
-       │     │     │     ├── <tr>
-       │     │     │     │     ├── <td>...</td>
-       │     │     │     │     └── <td>...</td>
-       │     │     │     └── <tr>
-       │     │     │           ├── <td>...</td>
-       │     │     │           └── <td>...</td>
-       │     │     └── <tfoot>
-       │     │           └── <tr>
-       │     │                 └── <td colspan="2">...</td>
+       │     ├── <section id="data">
+       │     │     ├── <h2>Tabelle</h2>
+       │     │     └── <table>
+       │     │           ├── <thead>
+       │     │           │     └── <tr>
+       │     │           │           ├── <th>...</th>
+       │     │           │           └── <th>...</th>
+       │     │           ├── <tbody>
+       │     │           │     ├── <tr>
+       │     │           │     │     ├── <td>...</td>
+       │     │           │     │     └── <td>...</td>
+       │     │           │     └── <tr>
+       │     │           │           ├── <td>...</td>
+       │     │           │           └── <td>...</td>
+       │     │           └── <tfoot>
+       │     │                 └── <tr>
+       │     │                       └── <td colspan="2">...</td>
        │     │
-       │     └── <form>
-       │           ├── <label for="name">Name</label>
-       │           ├── <input id="name" type="text">
-       │           ├── <label for="msg">Nachricht</label>
-       │           ├── <textarea id="msg"></textarea>
-       │           ├── <select>
-       │           │     ├── <option>...</option>
-       │           │     └── <option>...</option>
-       │           └── <button type="submit">Senden</button>
+       │     └── <section id="form">
+       │           ├── <h2>Kontaktformular</h2>
+       │           └── <form>
+       │                 ├── <label for="name">Name</label>
+       │                 ├── <input id="name" type="text">
+       │                 ├── <label for="msg">Nachricht</label>
+       │                 ├── <textarea id="msg"></textarea>
+       │                 ├── <select>
+       │                 │     ├── <option>...</option>
+       │                 │     └── <option>...</option>
+       │                 └── <button type="submit">Senden</button>
        │
        ├── <aside>
        │     ├── <section>
