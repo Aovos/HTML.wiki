@@ -1,5 +1,19 @@
 > Alle eingebundenen Dateien (Bilder, Videos, Audio, CSS, JS, interne Links, Downloads …) verwenden dasselbe Pfadsystem.
 
+### Beispiel: Ordnerstruktur (ASCII)
+```html
+projekt/
+├── index.html
+├── bild.jpg
+├── style.css
+├── unterordner/
+│   ├── datei.png
+│   └── tief/
+│       └── datei.txt
+└── downloads/
+    └── dokument.pdf
+```
+
 |Code‑Element|Code|Beschreibung|Beispiel|
 |-|-|-|-|
 |Aktueller Ordner|`./`|Verweist auf den aktuellen Ordner (kann weggelassen werden)|`bild.jpg`|
