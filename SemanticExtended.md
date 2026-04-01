@@ -111,7 +111,7 @@
 
 | Code | Code‑Element | Beschreibung |
 |------|--------------|--------------|
-| `<div>` | Allgemeiner Container | Neutrales Block‑Element ohne eigene Semantik, dient nur der Struktur |
+| `<div>` | Allgemeiner Container | Neutrales Block‑Element ohne Semantik, dient zum Strukturieren und Gruppieren verwandter Inhalte, häufig für CSS‑Styling verwendet |
 | `<h1>–<h6>` | Überschriften | Strukturieren den Inhalt hierarchisch, bilden die inhaltliche Gliederung |
 | `<hr>` | Trennlinie | Trennt Abschnitte optisch und strukturell, ohne eigenen Inhalt |
 | `<br>` | Zeilenumbruch | Erzwingt einen Zeilenumbruch, verändert nur die Struktur im Text |
