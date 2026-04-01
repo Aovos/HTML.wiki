@@ -1,4 +1,4 @@
-# [Home](https://github.com/Aovos/HTML/wiki)
+# [Home](https://github.com/Aovos/HTML/wiki/Grundaufbau)
 ### Basis
 - [Grundaufbau](https://github.com/Aovos/HTML/wiki/Grundaufbau)
 - [Metadaten](https://github.com/Aovos/HTML/wiki/Metadaten)
