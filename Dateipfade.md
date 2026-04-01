@@ -2,16 +2,34 @@
 
 ### Beispiel: Ordnerstruktur (ASCII)
 ```html
-projekt/
-├── index.html
-├── bild.jpg
-├── style.css
-├── unterordner/
-│   ├── datei.png
-│   └── tief/
-│       └── datei.txt
-└── downloads/
-    └── dokument.pdf
+# Vollständig logische Projektstruktur (mit höheren Ebenen)
+
+Dokumente/
+└── Code/
+    └── HTML-Projekte/
+        └── ProjektX/
+            ├── index.html
+            ├── assets/
+            │   ├── css/
+            │   │   └── style.css
+            │   ├── js/
+            │   │   └── script.js
+            │   ├── img/
+            │   │   ├── logo.png
+            │   │   └── header/
+            │   │       └── banner.jpg
+            │   ├── fonts/
+            │   │   └── roboto.woff2
+            │   └── media/
+            │       ├── video.mp4
+            │       └── audio.mp3
+            ├── content/
+            │   ├── artikel1.html
+            │   └── artikel2.html
+            └── downloads/
+                ├── dokument.pdf
+                └── daten.zip
+
 ```
 
 |Code‑Element|Code|Beschreibung|Beispiel|
