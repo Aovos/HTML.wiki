@@ -10,7 +10,13 @@
  │     ├── <meta name="author" content="...">
  │     ├── <link rel="icon" href="...">
  │     ├── <link rel="stylesheet" href="style.css">
- │     └── <script src="script.js"></script>
+ │     ├──  <script src="script.js"></script>
+ │     │
+ │     ├── <!-- Open Graph (OG) -->
+ │     ├── <meta property="og:title" content="Mein Wiki – Beispielseite">
+ │     ├── <meta property="og:type" content="website">
+ │     ├── <meta property="og:url" content="https://deine-domain.de/wiki/beispiel">
+ │     └── <meta property="og:image" content="https://deine-domain.de/assets/preview.jpg">
  │
  └── <body>
        ├── <header>
@@ -105,6 +111,10 @@
 | `<article>` | Artikel | Eigenständiger Inhalt, der auch isoliert Sinn ergibt |
 | `<aside>` | Nebeninhalt | Ergänzende Infos, Sidebar, Werbung, Zusatzlinks |
 | `<footer>` | Fußbereich | Abschlussbereich mit Infos wie Copyright, Links, Kontakt |
+| `og:title` | Open‑Graph‑Titel | Der Titel, der in der Vorschau erscheint, wenn die Seite auf Social‑Media geteilt wird |
+| `og:type` | Open‑Graph‑Typ | Definiert die Art des Inhalts, z. B. `website` für Seiten oder `article` für Beiträge |
+| `og:url` | Open‑Graph‑URL | Die eindeutige, vollständige URL der Seite, die Social‑Media‑Plattformen für die Vorschau verwenden |
+| `og:image` | Open‑Graph‑Bild | Das Vorschaubild, das beim Teilen der Seite angezeigt wird; sollte öffentlich erreichbar sein |
 
 
 ## Ebene 2 – Struktur‑Container (ohne eigenen Inhalt)
