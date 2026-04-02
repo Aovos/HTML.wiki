@@ -12,7 +12,7 @@
 ### Elemente
 - [Links](https://github.com/Aovos/HTML/wiki/Links)
 - [Bilder](https://github.com/Aovos/HTML/wiki/Bilder)
-- [Video&Audio](https://github.com/Aovos/HTML/wiki/Video&Audio)
+- [Audios](https://github.com/Aovos/HTML/wiki/Audios)
 - [Videos](https://github.com/Aovos/HTML/wiki/Videos)
 - [Embeds](https://github.com/Aovos/HTML/wiki/Embeds)
 - [Tabellen](https://github.com/Aovos/HTML/wiki/Tabellen)
