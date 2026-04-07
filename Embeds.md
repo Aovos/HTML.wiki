@@ -6,17 +6,19 @@
     title="Professional Cloud Architect Certification Course – Pass the Exam! (YouTube video)"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     referrerpolicy="strict-origin-when-cross-origin"
-    allowfullscreen>
+    allowfullscreen
+    loading="lazy"
+    frameborder="0">
 </iframe>
 ```
-> Externe Inhalte einbetten -> Bindet externe Inhalte wie Webseiten, YouTube‑Videos, Karten oder Tools ein.
-##### (Optionen)
 
-|Code‑Element:|Code:|Beschreibung:|
+> Externe Inhalte einbetten -> Bindet externe Inhalte wie Webseiten, YouTube‑Videos, Karten oder Tools ein.
+
+|Code‑Element|Code|Beschreibung|
 |-|-|-|
-|Breite setzen|`width="600"`|Legt die Breite des eingebetteten Inhalts fest (Pixel oder %)|
+|Breite setzen|`width="600"`|Legt die Breite des iframe‑Inhalts fest (Pixel oder %)|
 |Höhe setzen|`height="400"`|Legt die Höhe fest (Pixel oder %)|
-|Rahmen deaktivieren|`frameborder="0"`|Entfernt den iframe‑Rahmen (wird oft genutzt)|
-|Vollbild erlauben|`allowfullscreen`|Erlaubt, dass der externe Inhalt im Vollbild angezeigt werden kann|
-|Sicherheits‑/Zugriffsrechte|`allow="..."`|Erlaubt Funktionen wie z.B. `autoplay`, `clipboard-write`, `encrypted-media` usw.|
-|Ladeverhalten|`loading="lazy"`|Lädt das iframe erst, wenn es sichtbar wird (Performance‑Optimierung)|
+|Rahmen deaktivieren|`frameborder="0"`|Entfernt den iframe‑Rahmen|
+|Vollbild erlauben|`allowfullscreen` | Erlaubt Vollbildmodus für den eingebetteten Inhalt |
+|Sicherheits‑/Zugriffsrechte|`allow="..."`|Aktiviert Funktionen wie `autoplay`, `clipboard-write`, `encrypted-media` usw.|
+|Ladeverhalten |`loading="lazy"`|Lädt das iframe erst, wenn es sichtbar wird (Performance‑Optimierung)|
