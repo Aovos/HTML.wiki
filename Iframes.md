@@ -18,6 +18,8 @@
 |-|-|-|
 |Breite setzen|`width="600"`|Legt die Breite des iframe‑Inhalts fest (Pixel oder %)|
 |Höhe setzen|`height="400"`|Legt die Höhe fest (Pixel oder %)|
+|Externe Inhalte laden|`src="URL"`|Lädt eine externe Webseite, ein Video, eine Karte oder ein Tool in das iframe|
+|HTML direkt einbetten|`srcdoc="HTML-Code"`|Betten eigenen HTML‑Code direkt im iframe ein (z. B. für Demos, Sandbox‑Tests oder dynamisch generierte Inhalte)|
 |Rahmen deaktivieren|`frameborder="0"`|Entfernt den iframe‑Rahmen|
 |Vollbild erlauben|`allowfullscreen` | Erlaubt Vollbildmodus für den eingebetteten Inhalt |
 |Sicherheits‑/Zugriffsrechte|`allow="..."`|Aktiviert Funktionen wie `autoplay`, `clipboard-write`, `encrypted-media` usw.|
