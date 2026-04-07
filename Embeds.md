@@ -1,7 +1,15 @@
-|Code‑Element:|Code:|Beschreibung:|
-|-|-|-|
-|Externe Inhalte einbetten|`<iframe src="URL" Optionen></iframe>`|Bindet externe Inhalte wie Webseiten, YouTube‑Videos, Karten oder Tools ein.|
-
+```html
+<iframe
+    width="400"
+    height="200"
+    src="https://www.youtube.com/embed/u43gJJrVa1I?si=BoDW_puFsy8OEr_Z"
+    title="Professional Cloud Architect Certification Course – Pass the Exam! (YouTube video)"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen>
+</iframe>
+```
+> Externe Inhalte einbetten -> Bindet externe Inhalte wie Webseiten, YouTube‑Videos, Karten oder Tools ein.
 ##### (Optionen)
 
 |Code‑Element:|Code:|Beschreibung:|
