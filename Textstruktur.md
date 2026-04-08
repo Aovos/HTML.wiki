@@ -11,5 +11,8 @@
 |Blockquote|`<blockquote cite="URL">...</blockquote>`|Längeres, eingerücktes Zitat als Block; `cite` = Quelle (URL, maschinenlesbar)|<blockquote cite="https://example.com/artikel">Ein längeres Zitat.</blockquote>|
 |Inline‑Quote|`<q cite="URL">...</q>`|Kurzes Zitat im laufenden Text; `cite` = Quelle (URL, maschinenlesbar)|Er sagte: <q cite="https://example.com/dialog">Ich komme später</q>.|
 |Abkürzungen|`<abbr title="...">...</abbr>`|Markiert eine Abkürzung oder ein Akronym; `title` enthält die ausgeschriebene Bedeutung (Tooltip, semantische Info)|Ein <abbr title="Central Processing Unit">CPU</abbr>-Kern führt Befehle seriell aus.|
+|Adresse|`<address>...</address>`|Semantisches Element für Kontaktinformationen (Name, Anschrift, Telefon, E‑Mail); wird oft kursiv dargestellt|<address>Max Mustermann<br>Musterstraße 12<br>74821 Mosbach<br>Tel: <a href="tel:01234567890">01234 567890</a><br><a href="mailto:max@example.com">max@example.com</a></address>|
+
+
 
 
