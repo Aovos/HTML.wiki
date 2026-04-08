@@ -10,5 +10,6 @@
 |Definition List|`<dl><dt>...</dt><dd>...</dd></dl>`|dt=Definition Term      dd=Definitions Beschreibung (beide müssen angegeben werden|<dl><dt>RAID ausgeschrieben?</dt><dd>Redundant Array of Independent Disks</dd></dl>|
 |Blockquote|`<blockquote cite="URL">...</blockquote>`|Längeres, eingerücktes Zitat als Block; `cite` = Quelle (URL, maschinenlesbar)|<blockquote cite="https://example.com/artikel">Ein längeres Zitat.</blockquote>|
 |Inline‑Quote|`<q cite="URL">...</q>`|Kurzes Zitat im laufenden Text; `cite` = Quelle (URL, maschinenlesbar)|Er sagte: <q cite="https://example.com/dialog">Ich komme später</q>.|
+|Abkürzungen|`<abbr title="...">...</abbr>`|Markiert eine Abkürzung oder ein Akronym; `title` enthält die ausgeschriebene Bedeutung (Tooltip, semantische Info)|Ein <abbr title="Central Processing Unit">CPU</abbr>-Kern führt Befehle seriell aus.|
 
 
