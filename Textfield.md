@@ -51,3 +51,33 @@
   <label for="email">E-Mail</label>
   <input id="email" type="email">
 ```
+
+##### URL
+```html
+  <label for="url">Webadresse</label>
+  <input id="url" type="url">
+```
+
+##### Number
+```html
+  <label for="number">Zahlenwert</label>
+  <input id="number" type="number">
+```
+
+##### Date
+```html
+  <label for="date">Datum</label>
+  <input id="date" type="date">
+```
+
+##### Time
+```html
+  <label for="time">Uhrzeit</label>
+  <input id="time" type="time">
+```
+
+##### Datetime
+```html
+  <label for="datetime">Datum & Uhrzeit</label>
+  <input id="datetime" type="datetime-local">
+```
