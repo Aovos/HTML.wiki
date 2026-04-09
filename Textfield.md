@@ -1,5 +1,5 @@
 # Textfield
-> Ein `<input type="text">` ‑Element erzeugt ein einzeiliges Texteingabefeld für kurze, frei eingegebene Informationen.
+> Ein `<input>`‑Element erzeugt ein einzeiliges Texteingabefeld für kurze, frei eingegebene Informationen.
 
 ## Text-Types
 
@@ -31,7 +31,7 @@
          title="3–16 Zeichen, nur Buchstaben und Zahlen">
 ```
 
-## Spezielle Types
+## Spezielle Text-Types
 ##### Passwort
 ```html
   <label for="password">Passwort</label>
