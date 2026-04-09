@@ -215,17 +215,6 @@
 |Checkbox|`<input type="checkbox">`|Mehrfachauswahl möglich|AGB akzeptieren|
 |Radio|`<input type="radio" name="x">`|Nur eine Auswahl bei gleichem `name`|Farbe wählen|
 
-## Textarea
-
-```html
-<textarea rows="4" cols="40"></textarea>
-```
-
-|Code-Element|Code|Beschreibung|Beispiel|
-|-|-|-|-|
-|Textarea|`<textarea>`|Mehrzeiliges Texteingabefeld|Kommentar, Nachricht|
-|rows/cols|`rows="" cols=""`|Sichtbare Größe festlegen|`rows="5"`|
-
 ## Auswahllisten
 
 ```html
