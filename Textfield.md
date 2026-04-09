@@ -81,3 +81,23 @@
   <label for="datetime">Datum & Uhrzeit</label>
   <input id="datetime" type="datetime-local">
 ```
+
+## Atribute
+|Code-Element|Code|Beschreibung|Beispiel|
+|-|-|-|-|
+|placeholder|`placeholder="Text"`|Platzhaltertext im Eingabefeld|`<input placeholder="Name eingeben">`|
+|required|`required`|Eingabe ist verpflichtend|`<input required>`|
+|readonly|`readonly`|Wert kann angezeigt, aber nicht verändert werden|`<input readonly value="Fix">`|
+|disabled|`disabled`|Feld ist deaktiviert und nicht nutzbar|`<input disabled>`|
+|min|`min="0"`|Mindestwert für number/date/time|`<input type="number" min="0">`|
+|max|`max="100"`|Maximalwert|`<input type="number" max="100">`|
+|step|`step="1"`|Schrittweite (z. B. ganze Zahlen)|`<input type="number" step="1">`|
+|pattern|`pattern="[A-Za-z]+"`|RegEx‑Validierung für Eingaben|`<input pattern="[0-9]+">`|
+|maxlength|`maxlength="16"`|Maximale Zeichenanzahl|`<input maxlength="16">`|
+|minlength|`minlength="3"`|Minimale Zeichenanzahl|`<input minlength="3">`|
+|autocomplete|`autocomplete="on/off"`|Browser‑Autovervollständigung steuern|`<input autocomplete="off">`|
+|inputmode|`inputmode="numeric"`|Steuert Tastaturtyp auf mobilen Geräten|`<input inputmode="numeric">`|
+|name|`name="feldname"`|Name des Formularfelds (für Backend wichtig)|`<input name="username">`|
+|value|`value="Text"`|Vorgefüllter Standardwert|`<input value="Max">`|
+|size|`size="20"`|Breite des Eingabefelds in Zeichen|`<input size="20">`|
+|list|`list="vorschlaege"`|Verknüpft eine datalist für Vorschläge|`<input list="vorschlaege">`|
