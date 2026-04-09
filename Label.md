@@ -28,19 +28,3 @@
 |ID des Eingabefeldes| `id="feld-id"`| Identifiziert das Eingabefeld im HTML. Wichtig für Label, CSS und JavaScript - Nicht relevant für Server‑Übertragung.|`id="email"`|
 |Server‑Variablenname| `name="Server-Variable"`|Wichtigstes Formular‑Attribut. Unter diesem Namen wird der Wert(Value) an den Server übertragen.| `name="email"`|
 |Value‑Holder (Optional)| `value="..."`| Startwert oder aktueller Wert des Feldes. Wird vom Benutzer überschrieben und beim Absenden zusammen mit `name` übertragen.|`value="info@test.de"`|
-
-
-
-## 🎯 1. Zweck eines Labels
-- Beschriftet ein Eingabefeld sichtbar.
-- Verbessert Barrierefreiheit (Screenreader).
-- Klick auf das Label fokussiert das zugehörige Input-Feld.
-
----
-
-## 🔗 2. Verknüpfung Label → Input
-
-### Variante A: Über `for` + `id` (empfohlen)
-```html
-<label for="email">E-Mail</label>
-<input id="email" type="email" name="email">
