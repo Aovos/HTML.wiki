@@ -1,8 +1,8 @@
-### Textarea
+## Textarea
 
 Ein `<textarea>`‑Element erzeugt ein mehrzeiliges Texteingabefeld.
 
-### Beispiel
+## Beispiel
 
 ```html
 <textarea
@@ -20,7 +20,7 @@ Ein `<textarea>`‑Element erzeugt ein mehrzeiliges Texteingabefeld.
 ></textarea>
 ```
 
-### Attribut-Tabelle
+## Attribut-Tabelle
 
 |Code-Element|Code|Beschreibung|Beispiel|
 |-|-|-|-|
