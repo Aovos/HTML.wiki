@@ -170,36 +170,6 @@
 |Eindeutige IDs|Jedes Feld muss eine einzigartige `id` haben|
 |Gruppierung nutzen|Radios und thematische Bereiche → immer mit `<fieldset>` + `<legend>`|
 
-
-## Labels
-```html
-<label for="id-name">Displayname</label>
-<input type="text" id="id-name" name="übertragungsvariable" value="vordefinierterWert">
-```
-
-|Code-Element|Code|Beschreibung|Beispiel|
-|-|-|-|-|
-|Label (Beschriftung)| `<label for="id">`| Sichtbarer Text für Benutzer & Screenreader. Beschriftet das Eingabefeld.| `<label for="email">E‑Mail</label>`|
-|Verknüpfung Label → Input| `for="id"`| Verbindet Label mit Input über die gleiche `id`. Klick auf Label fokussiert das Feld.| `for="pw"`|
-|Art der Eingabe (Input-Typ)|`type="text"`|Bestimmt die Art des Eingabefeldes (Text, Zahl, Passwort, E‑Mail, Datum …)|`type="email"`|
-|ID des Eingabefeldes| `id="feld-id"`| Identifiziert das Eingabefeld im HTML. Wichtig für Label, CSS und JavaScript - Nicht relevant für Server‑Übertragung.|`id="email"`|
-|Server‑Variablenname| `name="Server-Variable"`|Wichtigstes Formular‑Attribut. Unter diesem Namen wird der Wert(Value) an den Server übertragen.| `name="email"`|
-|Value‑Holder (Optional)| `value="..."`| Startwert oder aktueller Wert des Feldes. Wird vom Benutzer überschrieben und beim Absenden zusammen mit `name` übertragen.|`value="info@test.de"`|
-
-## Eingabefeld Text
-
-|Typ|Code|Beschreibung|Beispiel|
-|-|-|-|-|
-|Text|`<input type="text">`|Standard-Textfeld|Name, Adresse|
-|E-Mail|`<input type="email">`|E-Mail-Adresse (mit Validierung)|info@example.com|
-|Passwort|`<input type="password">`|Eingabe wird verdeckt dargestellt|******|
-|Telefon|`<input type="tel">`|Telefonnummer|+49 123 4567|
-|URL|`<input type="url">`|Webadresse|https://example.com|
-|Number|`<input type="number">`|Zahlenfeld, optional mit Begrenzung|min/max|
-|Date|`<input type="date">`|Datumsauswahl|2026-03-30|
-|Time|`<input type="time">`|Uhrzeitauswahl|14:30|
-|Datetime|`<input type="datetime-local">`|Datum + Uhrzeit|2026-03-30T14:30|
-
 ## Checkbox--Radio
 
 ```html
