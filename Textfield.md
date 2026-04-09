@@ -1,0 +1,53 @@
+# Textfield
+> Ein `<input type="text">` ‑Element erzeugt ein einzeiliges Texteingabefeld für kurze, frei eingegebene Informationen.
+
+## Text-Types
+
+##### Nur Buchstaben
+```html
+  <label for="only-letters">Nur Buchstaben (a–z, A–Z)</label>
+  <input id="only-letters" type="text" pattern="[A-Za-z]+" 
+         title="Nur Buchstaben erlaubt">
+```
+
+##### Nur Zahlen
+```html
+  <label for="only-numbers">Nur Zahlen (0–9)</label>
+  <input id="only-numbers" type="text" pattern="[0-9]+" 
+         title="Nur Zahlen erlaubt">
+```
+
+##### Deutsche Postleitzahl
+```html
+  <label for="plz">Deutsche Postleitzahl (5 Ziffern)</label>
+  <input id="plz" type="text" pattern="^[0-9]{5}$" 
+         title="Bitte eine 5-stellige PLZ eingeben">
+```
+
+##### Benutzername
+```html
+  <label for="username">Benutzername (3–16 Zeichen)</label>
+  <input id="username" type="text" pattern="^[A-Za-z0-9]{3,16}$" 
+         title="3–16 Zeichen, nur Buchstaben und Zahlen">
+```
+
+## Spezielle Types
+##### Passwort
+```html
+  <label for="password">Passwort</label>
+  <input id="password" type="password"
+         pattern="^(?=.*[A-Z])(?=.*[0-9]).{8,}$"
+         title="Mindestens 8 Zeichen, ein Großbuchstabe und eine Zahl">
+```
+
+##### Telefonnummer
+```html
+  <label for="phone">Telefonnummer</label>
+  <input id="phone" type="tel">
+```
+
+##### E-Mail
+```html
+  <label for="email">E-Mail</label>
+  <input id="email" type="email">
+```
