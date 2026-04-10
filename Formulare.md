@@ -27,7 +27,7 @@
 - [Beispiel](#beispiel)
 - [Gruppierung](#gruppierung)
 - [Barrierefreiheit](#barrierefreiheit)
-- [Labels](#labels)
+- [Attribute](#attribute)
 
 ## Beispiel
 ``` html
