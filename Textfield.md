@@ -26,7 +26,7 @@
 
 ##### Benutzername
 ```html
-  <label for="username">Benutzername (3–16 Zeichen)</label>
+  <label for="username">Benutzername (3–16 Zeichen, nur Buchstaben und Zahlen)</label>
   <input id="username" type="text" pattern="^[A-Za-z0-9]{3,16}$" 
          title="3–16 Zeichen, nur Buchstaben und Zahlen">
 ```
