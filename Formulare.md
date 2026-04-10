@@ -170,35 +170,7 @@
 |Eindeutige IDs|Jedes Feld muss eine einzigartige `id` haben|
 |Gruppierung nutzen|Radios und thematische Bereiche → immer mit `<fieldset>` + `<legend>`|
 
-## Checkbox--Radio
 
-```html
-<input type="checkbox" id="agb">
-<label for="agb">AGB akzeptieren</label>
-
-<input type="radio" name="farbe" value="rot"> Rot
-<input type="radio" name="farbe" value="blau"> Blau
-```
-
-|Typ|Code|Beschreibung|Beispiel|
-|-|-|-|-|
-|Checkbox|`<input type="checkbox">`|Mehrfachauswahl möglich|AGB akzeptieren|
-|Radio|`<input type="radio" name="x">`|Nur eine Auswahl bei gleichem `name`|Farbe wählen|
-
-## Auswahllisten
-
-```html
-<select>
-  <option>Rot</option>
-  <option>Blau</option>
-</select>
-```
-
-|Typ|Code|Beschreibung|Beispiel|
-|-|-|-|-|
-|Select|`<select>`|Auswahlmenü|Farbauswahl|
-|Option|`<option>`|Eintrag in Auswahl|Rot, Blau|
-|Mehrfachauswahl|`<select multiple>`|Erlaubt mehrere ausgewählte Optionen|STRG+Klick|
 
 ## Buttons
 
