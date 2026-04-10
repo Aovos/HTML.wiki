@@ -28,13 +28,6 @@
 - [Gruppierung](#gruppierung)
 - [Barrierefreiheit](#barrierefreiheit)
 - [Labels](#labels)
-- [Eingabefeld Text](#eingabefeld-text)
-- [Checkbox--Radio](#checkbox--radio)
-- [Textarea](#textarea)
-- [Auswahllisten](#auswahllisten)
-- [Buttons](#buttons)
-- [Atribute](#atribute)
-- [Musterprüfung](#musterprüfung)
 
 ## Beispiel
 ``` html
