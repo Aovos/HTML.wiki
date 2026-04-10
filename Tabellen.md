@@ -14,6 +14,8 @@
 
   <tfoot>   = Tabellenfuß (z. B. Zusammenfassung, Stand, Hinweise)
 ```
+
+
 ### Beispiel
 
 <table>
@@ -43,6 +45,37 @@
     </tr>
   </tfoot>
 </table>
+
+
+```html
+<table>
+  <caption>Benutzerübersicht</caption>
+
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Alter</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>Anna</td>
+      <td>24</td>
+    </tr>
+    <tr>
+      <td>Markus</td>
+      <td>31</td>
+    </tr>
+  </tbody>
+
+  <tfoot>
+    <tr>
+      <td colspan="2">Stand: 2026</td>
+    </tr>
+  </tfoot>
+</table>
+```
 
 ### Struktur
 
