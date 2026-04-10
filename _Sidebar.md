@@ -24,3 +24,4 @@
 - [Textarea](https://github.com/Aovos/HTML/wiki/Textarea)
 - [Checkbox](https://github.com/Aovos/HTML/wiki/Checkbox)
 - [Selecet](https://github.com/Aovos/HTML/wiki/Select)
+- [Button](https://github.com/Aovos/HTML/wiki/Button)
