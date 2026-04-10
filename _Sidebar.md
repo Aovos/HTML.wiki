@@ -17,7 +17,6 @@
 - [Iframes](https://github.com/Aovos/HTML/wiki/Iframes)
 - [Embeds](https://github.com/Aovos/HTML/wiki/Embeds)
 - [Tabellen](https://github.com/Aovos/HTML/wiki/Tabellen)
-- [Formulare](https://github.com/Aovos/HTML/wiki/Formulare)
 ### Formulare
 - [Formulare](https://github.com/Aovos/HTML/wiki/Formulare)
 - [Textfield](https://github.com/Aovos/HTML/wiki/Textfield)
