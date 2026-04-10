@@ -1,5 +1,5 @@
-## Radio Button
-> Ein Radio‑Button wird genutzt, um genau eine Option aus einer Gruppe auszuwählen; mehrere Buttons gehören über denselben `name`‑Wert zusammen.
+## RadioButton
+> Ein <radio>‑Button wird genutzt, um genau eine Option aus einer Gruppe auszuwählen; mehrere Buttons gehören über denselben `name`‑Wert zusammen.
 
 ## Beispiel
 ```html
