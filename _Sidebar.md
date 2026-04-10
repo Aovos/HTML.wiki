@@ -1,4 +1,4 @@
-# - [Home](https://github.com/Aovos/HTML/wiki/Home)
+### [Home](https://github.com/Aovos/HTML/wiki/Home)
 
 ### Basis
 - [SemanticBasic](https://github.com/Aovos/HTML/wiki/SemanticBasic)
