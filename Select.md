@@ -1,5 +1,5 @@
 ## Select
-> Ein Select‑Element wird genutzt, um eine Option aus einer Auswahlliste zu wählen; optional können auch mehrere Optionen auswählbar sein.
+> Ein <select>‑Element wird genutzt, um eine Option aus einer Auswahlliste zu wählen; optional können auch mehrere Optionen auswählbar sein.
 
 ## Beispiel
 ```html
